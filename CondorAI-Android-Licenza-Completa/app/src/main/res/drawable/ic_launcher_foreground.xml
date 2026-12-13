@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized CondorAI terminal emblem -->
+    <path
+        android:fillColor="#FF6B35"
+        android:pathData="M30,30h48a8,8 0,0 1,8 8v32a8,8 0,0 1,-8 8h-48a8,8 0,0 1,-8 -8v-32a8,8 0,0 1,8 -8z" />
+    <path
+        android:fillColor="#0A0A0A"
+        android:pathData="M34,36h40a4,4 0,0 1,4 4v28a4,4 0,0 1,-4 4h-40a4,4 0,0 1,-4 -4v-28a4,4 0,0 1,4 -4z" />
+    <!-- Prompt chevron > -->
+    <path
+        android:strokeColor="#00FF88"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M40,46l10,8l-10,8" />
+    <!-- Blinking cursor block _ -->
+    <path
+        android:fillColor="#FF0080"
+        android:pathData="M56,58h14v5h-14z" />
+</vector>

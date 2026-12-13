@@ -1,0 +1,18 @@
+====================================================
+WEBGEN AI / CONDOR AI - ANDROID EDITION (LICENZA COMPLETA)
+====================================================
+
+Stato: LICENZA ILLIMITATA ATTIVA
+Piano Acquistato: Licenza Master
+PIN Master di Sblocco: ••••@# (Riservato CONDORPROF)
+Data Emissione: 13/12/2026, 15:30:50
+
+ISTRUZIONI DI INSTALLAZIONE (VERSIONE ANDROID KOTLIN + JETPACK COMPOSE):
+1. Estrai l'archivio ZIP sul tuo computer.
+2. Apri la cartella estratta in Android Studio (dove si trova settings.gradle.kts).
+3. Imposta GEMINI_API_KEY nell'ambiente di build (oppure collega un backend proxy).
+4. Compila APK/AAB da Build > Build Bundle(s) / APK(s).
+
+Grazie per l'acquisto! La tua copia è già configurata con licenza illimitata.
+Puoi usare il tuo PIN Master riservato in qualsiasi momento per gestire i prezzi del listino.
+====================================================

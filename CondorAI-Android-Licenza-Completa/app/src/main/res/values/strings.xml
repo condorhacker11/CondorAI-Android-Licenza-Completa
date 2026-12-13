@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CondorAI</string>
+    <string name="app_subtitle">Programma Professionale 2026 creato da CONDORPROF © Copyright</string>
+    <string name="nav_dashboard">Progetti</string>
+    <string name="nav_editor">Editor AI</string>
+    <string name="nav_pricing">Listino</string>
+    <string name="action_potenzia">⚡ POTENZIA</string>
+    <string name="action_generate">GENERA SITO</string>
+    <string name="action_export_zip">Esporta .ZIP</string>
+    <string name="action_pin_license">PIN Licenza</string>
+    <string name="label_demo_pin_hint">PIN di prova limitata: condor (5 generazioni)</string>
+</resources>
